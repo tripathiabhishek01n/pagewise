@@ -1,0 +1,41 @@
+{
+  "name": "pagewise",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A SQL database engine written from scratch in TypeScript, with a visual query explainer.",
+  "license": "MIT",
+  "author": "Abhishek Tripathi (https://github.com/tripathiabhishek01n)",
+  "homepage": "https://tripathiabhishek01n.github.io/pagewise/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tripathiabhishek01n/pagewise.git"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "node src/cli/main.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "bench": "node scripts/bench.ts"
+  },
+  "dependencies": {
+    "@fontsource-variable/schibsted-grotesk": "^6.0.1",
+    "@fontsource/ibm-plex-mono": "^6.0.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}
